@@ -1,9 +1,9 @@
-# <span style="color:blue">ATHENA</span>
+# <span style="color:blue"></span>
 <p align="center">
   <img src="https://github.com/smlacava/Metis/blob/main/Images/icon.png" width="300" title="hover text">
 </p>
 
-***Metis*** (*Manager for Experimental Tests on Individuality Studies*) is a Python-based toolbox which is able to perform some common analysis on Individuality, through a practical graphic interface.
+**Metis** (*Manager for Experimental Tests on Individuality Studies*) is a Python-based toolbox which is able to perform some common analysis on Individuality, through a practical graphic interface.
 
 In particular, it is able to execute feature selection, statistical analysis and biometrical analysis.
 
