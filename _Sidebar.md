@@ -1,4 +1,4 @@
-- [**Metis**](https://github.com/smlacava/Metis/wiki/Metis)
+- [**Metis**](https://github.com/smlacava/Metis/wiki/Home)
 - [**Single Analysis**](https://github.com/smlacava/Metis/wiki/Single-analysis)
 - [**Double Analysis**](https://github.com/smlacava/Metis/wiki/Double-analysis)
 - [**Data Files**](https://github.com/smlacava/Metis/wiki/Data-files)
