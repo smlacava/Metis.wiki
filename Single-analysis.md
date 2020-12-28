@@ -1,4 +1,4 @@
-# <span style="color:blue">Single Analysis</span>
+# <span style="color:blue"></span>
 <p align="center">
   <img src="https://github.com/smlacava/Metis/blob/main/Images/icon.png" width="300" title="hover text">
 </p>
