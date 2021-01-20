@@ -67,4 +67,15 @@ It has to be taken into account that the number of the first feature is consider
 
 # Principal Component Analysis
 
+The PCA (Principal Component Analysis) is a technique which computes the principal components related to the considered dataset, and uses them to perform a change of basis of the data into an orthorormal basis data, in which the dimensions result to be linearly uncorrelated.
+
+
+If this technique is applied, then only the first few principal components, while the rest are removed.
+
+<br><br>
+
 # Independent Component Analysis
+
+The ICA (Independent Component Analysis) is a blind source separation technique which allows to separate linearly mixed sources, by decomposing them into linerly independent components.
+
+A typical application of an ICA application is the so called ["cocktail party problem"](https://en.wikipedia.org/wiki/Cocktail_party_effect), where the data samples are obtained recording, in different points of the room people talking simultaneously (so, each sample contains more than a person's voice), and then the single speech signals are separated through the ICA technique.
