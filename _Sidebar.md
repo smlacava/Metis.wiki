@@ -2,6 +2,6 @@
 - [**Single Analysis**](https://github.com/smlacava/Metis/wiki/Single-analysis)
 - [**Double Analysis**](https://github.com/smlacava/Metis/wiki/Double-analysis)
 - [**Data Files**](https://github.com/smlacava/Metis/wiki/Data-files)
-- [**Feature Selection**](https://github.com/smlacava/Metis/wiki/Feature-selection)
+- [**Feature Selection and Extraction**](https://github.com/smlacava/Metis/wiki/Feature-selection)
 - [**Statistical Analysis**](https://github.com/smlacava/Metis/wiki/Statistical-analysis)
-- [**Biometrical Analysis**](https://github.com/smlacava/Metis/wiki/Biometrical-analysis)
+- [**Biometric Analysis**](https://github.com/smlacava/Metis/wiki/Biometric-analysis)
