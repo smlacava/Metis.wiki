@@ -5,7 +5,7 @@
 
 #
 
-**METIS** is able to perform a statistical analysis between groups involved in the [Double Analysis](https://github.com/smlacava/Metis/wiki/Double-analysis), both between the features and the [distributions of similarity scores].
+**METIS** is able to perform a statistical analysis between groups involved in the [Double Analysis](https://github.com/smlacava/Metis/wiki/Double-analysis), both between the features and the [distributions of similarity scores](https://github.com/smlacava/Metis/wiki/Similarity-scores).
 
 In particular, the toolbox provides both inferential statistical tests and descriptive statistics.
 
