@@ -11,4 +11,4 @@ In particular, it is able to extract [similarity scores](https://github.com/smla
 
 <br><br>
 
-At the end of the analysis, the results will be resulted in terms of figures, and eventually rendered as a pdf file.
+At the end of the analysis, the results will be provided in terms of figures, and eventually rendered as a pdf file.
