@@ -14,13 +14,3 @@
 • **Manhattan distance**
  
 • **Mahalanobis distance**
-
-<br><br>
-
-Among the descriptive statistics, it is possible to compute:
-
-• The **central tendency** (mean and median)
-
-• The **variability** (standard deviation)
- 
-• The **effect size** (Cohen's d)
