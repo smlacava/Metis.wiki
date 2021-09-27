@@ -5,9 +5,10 @@
 
 	• [*Double Analysis*](https://github.com/smlacava/Metis/wiki/Double-analysis)
 
-	• [*Cluster Analysis*](https://github.com/smlacava/Metis/wiki/Cluster-analysis)
 
 - **Functionalities**
+
+	• [*Cluster Analysis*](https://github.com/smlacava/Metis/wiki/Cluster-analysis)
 
 	• [*Estimation of Similarity Scores*](https://github.com/smlacava/Metis/wiki/Similarity-scores)
 
