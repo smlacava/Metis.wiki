@@ -5,9 +5,9 @@
 
 #
 
-The **Double Anaysis** mode allows to perform the analysis related to a two datasets, as single files, using one of the formats specified in [**Data Files**](https://github.com/smlacava/Metis/wiki/Data-files).
+The **Double Analysis** mode allows you to perform the analysis related to two datasets, as single files, using one of the formats specified in [**Data Files**](https://github.com/smlacava/Metis/wiki/Data-files).
 
-In particular, it is able to execute [feature selection](https://github.com/smlacava/Metis/wiki/Feature-selection) and [biometrical analysis](https://github.com/smlacava/Metis/wiki/Biometrical-analysis) on the single dataset, and then some [statistical analysis](https://github.com/smlacava/Metis/wiki/Statistical-analysis) between them.
+In particular, it is able to extract [similarity scores](https://github.com/smlacava/Metis/wiki/Similarity-scores) and to evaluate [biometric performance](https://github.com/smlacava/Metis/wiki/Biometric-analysis) on them, to apply [feature selection and extraction algorithms](https://github.com/smlacava/Metis/wiki/Feature-selection), and to perform [statistical analyzes](https://github.com/smlacava/Metis/wiki/Statistical-analysis) on both features and similarity scores.
 
 <br><br>
 
